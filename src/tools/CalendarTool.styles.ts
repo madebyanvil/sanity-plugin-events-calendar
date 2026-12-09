@@ -1,5 +1,5 @@
 import {blue} from '@sanity/color'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 import {theme} from '../styles/theme'
 

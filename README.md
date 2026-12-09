@@ -5,7 +5,7 @@
 [![npm bundle size](https://img.shields.io/bundlephobia/minzip/sanity-plugin-events-calendar?label=gzip%20size)](https://bundlephobia.com/package/sanity-plugin-events-calendar)
 [![GitHub license](https://img.shields.io/github/license/madebyanvil/sanity-plugin-events-calendar)](https://github.com/madebyanvil/sanity-plugin-events-calendar/blob/main/LICENSE)
 
-> This is a **Sanity Studio v3** plugin for creating and managing calendar events.
+> This is a **Sanity Studio v6 and v7** plugin for creating and managing calendar events.
 
 ## Installation
 
