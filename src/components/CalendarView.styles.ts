@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 import {disabledStyles, theme} from '../styles/theme'
 
@@ -53,6 +53,7 @@ export const CategorySelector = styled.select`
   font-size: ${theme.fontSizes.base};
   background-color: white;
   cursor: pointer;
+  appearance: auto;
 
   &:focus {
     outline: 2px solid ${theme.colors.event.default.border};
